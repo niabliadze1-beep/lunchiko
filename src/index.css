@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Georgian", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-lunch-green: #16a34a;
+  --color-lunch-green-dark: #14532d;
+  --color-lunch-green-soft: #ecfdf5;
+  --color-lunch-orange: #f97316;
+  --color-lunch-orange-dark: #c2410c;
+  --color-lunch-orange-soft: #fff7ed;
+  --color-lunch-canvas: #f7faf4;
+  --color-lunch-ink: #162920;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f7faf4;
+    color: #162920;
+    font-family: "Noto Sans Georgian", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.btn-2d-orange {
+  background-color: #f97316;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #c2410c;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, box-shadow 140ms ease;
+}
+.btn-2d-orange:hover {
+  background-color: #ea580c;
+}
+.btn-2d-orange:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #c2410c;
+}
+
+.btn-2d-green {
+  background-color: #16a34a;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #15803d;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease, box-shadow 140ms ease;
+}
+.btn-2d-green:hover {
+  background-color: #15803d;
+}
+.btn-2d-green:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #14532d;
+}
+
+.btn-2d-white {
+  background-color: #ffffff;
+  color: #162920;
+  border: 2px solid #d7e4d3;
+  box-shadow: 0 4px 0 #d7e4d3;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), border-color 140ms ease, box-shadow 140ms ease;
+}
+.btn-2d-white:hover {
+  border-color: #16a34a;
+}
+.btn-2d-white:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #d7e4d3;
+}
+
+.card-2d {
+  background-color: #ffffff;
+  border: 2px solid #dce8d8;
+  box-shadow: 0 6px 0 rgba(20, 83, 45, 0.08);
+}
+
+.hero-float {
+  animation: heroFloat 3.4s ease-in-out infinite;
+}
+
+@keyframes heroFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.fade-slide-in {
+  animation: fadeSlideIn 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.game-canvas-wrap {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-float,
+  .fade-slide-in {
+    animation: none;
+  }
+}

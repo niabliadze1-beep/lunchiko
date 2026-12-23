@@ -1,0 +1,6 @@
+{
+  "name": "ლანჩიკო",
+  "description": "ლანჩიკო: ვეხმარებით სტუდენტებს იაფი, ჯანსაღი ლანჩის პოვნაში 5 წუთში",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
